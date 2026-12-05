@@ -1,0 +1,30 @@
+---
+layout: default
+title: AI personas workshop
+---
+
+# AI personas workshop
+
+**Friday 5 February 2027, 10:00–17:00**  
+Utrecht University, Janskerkhof 2-3, room 021
+
+A one-day workshop on language models and the personas they take on. The theme is broad. Anything related to the following is welcome:
+
+- self-reference in language models
+- subjectivity
+- the limits of context adaptation, for example switching between personas
+- parallels with language acquisition
+- sociolinguistic characteristics of a model and its "identity"
+
+The workshop is part of my NWO Open Competition XS project on AI personas.
+
+### Speakers
+
+- Rick Nouwen (Tilburg University)
+- Elin McCready (Universitat Autònoma de Barcelona)
+
+More speakers to be announced. The programme will follow.
+
+### Contact
+
+Organised by [Lisa Bylinina](/) (Utrecht University).
