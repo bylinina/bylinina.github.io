@@ -20,8 +20,8 @@ The workshop is part of my NWO Open Competition XS project on AI personas.
 
 ### Speakers
 
-- Rick Nouwen (Tilburg University)
-- Elin McCready (Universitat Autònoma de Barcelona)
+- [Rick Nouwen](https://ricknouwen.org/) (Tilburg University)
+- [Elin McCready](https://sites.google.com/site/esmccready/elin-mccready) (Universitat Autònoma de Barcelona)
 
 More speakers to be announced. The programme will follow.
 
