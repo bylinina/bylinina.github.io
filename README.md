@@ -12,7 +12,12 @@ Are you here to find some of my teaching materials? Probably you are looking for
 
 ## News
 
-- I am going to Tromsø 20-22 October 2026 to give a workshop (seminar? tutorial?) at [C-LaBL](https://uit.no/research/clabl) on using language models in psycholinguistic research.
+- Together with [Elena Tribushinina](https://www.uu.nl/staff/ETribushinina), [Elma Blom](https://www.uu.nl/staff/WBTBlom) (UU) and [Ruurd Kuiper](https://research.umcutrecht.nl/researchers/ruurd-kuiper/) (UMC Utrecht), I got a [Dynamics of Youth](https://www.uu.nl/en/research/dynamics-of-youth) grant to find out whether language models can help diagnose developmental language disorder (DLD) from children's narratives, in monolingual and multilingual children.
+- I'll be teaching a course, "Language models for linguistic research", at [ESSLLI 2027](https://2027.esslli.eu/) in Tartu (August 2027).
+- Co-organizing the [What LLMs Can(not) Do](https://what-llms-can-not-do.org/) workshop at COLING 2027 in Macau, May 2027.
+- Organizing a one-day [workshop on AI personas](/personas-workshop/) in Utrecht on 5 February 2027.
+- I'll be an invited speaker at the Lorentz Center workshop "Is language comprehension inherently multimodal?" (Leiden, 21-25 June 2027).
+- Gave a workshop (seminar? tutorial?) at [C-LaBL](https://uit.no/research/clabl) in Tromsø, 20-22 October 2026, on using language models in psycholinguistic research.
 - Results of an Applied Data Science thesis project that I supervised are in the news: [UU press-release](https://www.uu.nl/en/news/quality-of-environmental-impact-assessments-for-rare-earth-mining-in-chile-in-doubt), [EurekAlert](https://www.eurekalert.org/news-releases/1137632).
 - Presented [our BabyLM paper](https://aclanthology.org/2025.babylm-main.5/) in Suzhou.
 - Gave a keynote at the [SIGTYP workshop](https://sigtyp.github.io/workshop.html) at ACL 2025.
