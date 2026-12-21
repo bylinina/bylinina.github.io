@@ -24,6 +24,7 @@ The workshop is part of my NWO Open Competition XS project on AI personas.
 - [Elin McCready](https://sites.google.com/site/esmccready/elin-mccready) (Universitat Autònoma de Barcelona)
 - [Jiří Milička](https://explorer.cuni.cz/person/1677557778057717) (Charles University, Prague)
 - [Fintan Mallory](https://www.durham.ac.uk/staff/fintan-d-mallory/) (Durham University)
+- [Flor Miriam Plaza del Arco](https://www.universiteitleiden.nl/en/staffmembers/flor-miriam-plaza-del-arco) (Leiden University)
 
 More speakers to be announced. The programme will follow.
 
