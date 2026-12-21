@@ -25,6 +25,7 @@ The workshop is part of my NWO Open Competition XS project on AI personas.
 - [Jiří Milička](https://explorer.cuni.cz/person/1677557778057717) (Charles University, Prague)
 - [Fintan Mallory](https://www.durham.ac.uk/staff/fintan-d-mallory/) (Durham University)
 - [Flor Miriam Plaza del Arco](https://www.universiteitleiden.nl/en/staffmembers/flor-miriam-plaza-del-arco) (Leiden University)
+- [Pedro Henrique Luz de Araujo](https://peluz.github.io/) (University of Vienna)
 
 More speakers to be announced. The programme will follow.
 
